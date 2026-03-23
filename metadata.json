@@ -1,0 +1,5 @@
+{
+  "name": "MiSched",
+  "description": "Centralized, role-based university scheduling and attendance tracking system.",
+  "requestFramePermissions": []
+}

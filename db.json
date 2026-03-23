@@ -1,0 +1,282 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "System Admin",
+      "email": "admin@misched.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "admin"
+    },
+    {
+      "id": "1774010075531",
+      "name": "RIJAN",
+      "email": "rijanmhj2075@gmail.com",
+      "password": "$2a$10$gIv/VfJyyZoNXPLUGz6LBOe3N32PgqxjNo/Kdjo8Z9SqyABqSfnRe",
+      "role": "staff"
+    },
+    {
+      "id": "staff-1",
+      "name": "Prof. Charles Xavier",
+      "email": "xavier@misched.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "staff"
+    },
+    {
+      "id": "staff-2",
+      "name": "Dr. Stephen Strange",
+      "email": "strange@misched.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "staff"
+    },
+    {
+      "id": "1774010088481",
+      "name": "rijan",
+      "email": "rijanmhj2077@gmail.com",
+      "password": "$2a$10$Ih/uPxpzupDJ5m3lxRkr7Ox0U3TcvRocP9N.bCf0vti2stUiuK7o.",
+      "role": "student",
+      "studentId": "10412240"
+    },
+    {
+      "id": "1774010258784",
+      "name": "rij",
+      "email": "rijaan@gmail.com",
+      "password": "$2a$10$qmvZaK.ubQ797NXjJpzCe.r0jGaY4zwHn/7ICIsyZqtjFmkZ2r0yW",
+      "role": "student",
+      "studentId": "12012121"
+    },
+    {
+      "id": "student-1",
+      "name": "Alice Smith",
+      "email": "alice@student.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "student",
+      "studentId": "2024001"
+    },
+    {
+      "id": "student-2",
+      "name": "Bob Jones",
+      "email": "bob@student.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "student",
+      "studentId": "2024002"
+    },
+    {
+      "id": "student-3",
+      "name": "Charlie Brown",
+      "email": "charlie@student.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "student",
+      "studentId": "2024003"
+    },
+    {
+      "id": "student-4",
+      "name": "Diana Prince",
+      "email": "diana@student.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "student",
+      "studentId": "2024004"
+    },
+    {
+      "id": "student-5",
+      "name": "Ethan Hunt",
+      "email": "ethan@student.com",
+      "password": "$2a$10$KnTk9CWR6p5CsFfteCqUGuRLm4UXmUf3grGEOxmBJW26DJ3.saXta",
+      "role": "student",
+      "studentId": "2024005"
+    }
+  ],
+  "modules": [
+    {
+      "id": "1774010105821",
+      "name": "COMPUTER NETWORKING",
+      "code": "COM161",
+      "isEnrollmentOpen": true
+    },
+    {
+      "id": "1774010193428",
+      "name": "Cyber Security",
+      "code": "COM682",
+      "isEnrollmentOpen": true
+    },
+    {
+      "id": "mod-1",
+      "name": "Introduction to Programming",
+      "code": "COMP101",
+      "isEnrollmentOpen": true
+    },
+    {
+      "id": "mod-2",
+      "name": "Data Structures",
+      "code": "COMP201",
+      "isEnrollmentOpen": true
+    },
+    {
+      "id": "mod-3",
+      "name": "Web Development",
+      "code": "COMP301",
+      "isEnrollmentOpen": true
+    }
+  ],
+  "lectures": [
+    {
+      "id": "1774010140859",
+      "moduleId": "1774010105821",
+      "staffId": "1774010075531",
+      "room": "161",
+      "startTime": "2026-03-23T09:30",
+      "endTime": "2026-03-23T11:30"
+    },
+    {
+      "id": "1774010160235",
+      "moduleId": "1774010105821",
+      "staffId": "1774010075531",
+      "room": "161",
+      "startTime": "2026-03-23T11:30",
+      "endTime": "2026-03-23T13:30"
+    },
+    {
+      "id": "1774010214754",
+      "moduleId": "1774010193428",
+      "staffId": "1774010075531",
+      "room": "161",
+      "startTime": "2026-03-23T14:30",
+      "endTime": "2026-03-23T15:30"
+    }
+  ],
+  "attendance": [
+    {
+      "lectureId": "1774010140859",
+      "studentId": "1774010088481",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:14.616Z"
+    },
+    {
+      "lectureId": "1774010140859",
+      "studentId": "1774010258784",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:15.171Z"
+    },
+    {
+      "lectureId": "1774010160235",
+      "studentId": "1774010088481",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:18.675Z"
+    },
+    {
+      "lectureId": "1774010160235",
+      "studentId": "1774010258784",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:19.484Z"
+    },
+    {
+      "lectureId": "1774010214754",
+      "studentId": "1774010088481",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:23.350Z"
+    },
+    {
+      "lectureId": "1774010214754",
+      "studentId": "1774010258784",
+      "status": "late",
+      "timestamp": "2026-03-20T12:38:26.102Z"
+    },
+    {
+      "lectureId": "1774010140859",
+      "studentId": "student-1",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:30.000Z"
+    },
+    {
+      "lectureId": "1774010140859",
+      "studentId": "student-2",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:31.000Z"
+    },
+    {
+      "lectureId": "1774010140859",
+      "studentId": "student-5",
+      "status": "late",
+      "timestamp": "2026-03-20T12:38:32.000Z"
+    },
+    {
+      "lectureId": "1774010160235",
+      "studentId": "student-1",
+      "status": "present",
+      "timestamp": "2026-03-20T12:38:33.000Z"
+    },
+    {
+      "lectureId": "1774010160235",
+      "studentId": "student-2",
+      "status": "absent",
+      "timestamp": "2026-03-20T12:38:34.000Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "1774010112553",
+      "studentId": "1774010088481",
+      "moduleId": "1774010105821"
+    },
+    {
+      "id": "1774010197842",
+      "studentId": "1774010088481",
+      "moduleId": "1774010193428"
+    },
+    {
+      "id": "1774010201605",
+      "studentId": "1774010088481",
+      "moduleId": "1774010105821"
+    },
+    {
+      "id": "1774010264030",
+      "studentId": "1774010258784",
+      "moduleId": "1774010105821"
+    },
+    {
+      "id": "1774010267381",
+      "studentId": "1774010258784",
+      "moduleId": "1774010193428"
+    },
+    {
+      "id": "enr-1",
+      "studentId": "student-1",
+      "moduleId": "mod-1"
+    },
+    {
+      "id": "enr-2",
+      "studentId": "student-1",
+      "moduleId": "mod-2"
+    },
+    {
+      "id": "enr-3",
+      "studentId": "student-2",
+      "moduleId": "mod-1"
+    },
+    {
+      "id": "enr-4",
+      "studentId": "student-3",
+      "moduleId": "mod-3"
+    },
+    {
+      "id": "enr-5",
+      "studentId": "student-4",
+      "moduleId": "mod-2"
+    },
+    {
+      "id": "enr-6",
+      "studentId": "student-5",
+      "moduleId": "mod-1"
+    }
+  ],
+  "passwordRequests": [
+    {
+      "id": "1774010754225",
+      "userId": "1774010075531",
+      "userName": "RIJAN",
+      "userEmail": "rijanmhj2075@gmail.com",
+      "userRole": "staff",
+      "status": "completed",
+      "timestamp": "2026-03-20T12:45:54.225Z"
+    }
+  ]
+}
